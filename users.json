@@ -1,0 +1,16 @@
+{
+  "users": {
+    "admin": {
+      "password": "1234",
+      "exp_date": 1799111308,
+      "max_connections": 1,
+      "created_at": 1767575308
+    },
+    "samer": {
+      "password": "1234",
+      "exp_date": 1770171128,
+      "max_connections": 1,
+      "created_at": 1767579128
+    }
+  }
+}
